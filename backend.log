@@ -1,0 +1,7 @@
+◇ injected env (4) from backend/.env // tip: ⌘ override existing { override: true }
+Backend running on port 5005
+MongoDB connection error: querySrv ENOTFOUND _mongodb._tcp.cluster0.fbtw6vq.mongodb.net
+Attempting local database fallback...
+MongoDB Connected to: mongodb://127.0.0.1:27017/clearchain
+[Backend] OTP generated for thanchanb@gmail.com: 917129
+[Backend] OTP generated for thanchanb@gmail.com: 659385
